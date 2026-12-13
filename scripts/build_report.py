@@ -695,7 +695,7 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--student-email", default="[Student Email]")
     parser.add_argument(
         "--github-url",
-        default="[ADD FINAL REPOSITORY URL BEFORE SUBMISSION]",
+        default="https://github.com/Zephyr-shroom/MFE411TC-PFA-Defect-Prediction",
     )
     return parser.parse_args()
 
