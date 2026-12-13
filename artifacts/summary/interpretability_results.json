@@ -1,0 +1,74 @@
+{
+  "holdout_records": 560,
+  "holdout_positive_rate": 0.26785714285714285,
+  "holdout_pr_auc": 0.9113030740549795,
+  "best_f2_threshold": 0.45,
+  "development_oof_best_f2": 0.9289256198347107,
+  "development_oof_precision_at_best_f2": 0.8822605965463108,
+  "development_oof_recall_at_best_f2": 0.9413735343383585,
+  "holdout_at_selected_threshold": {
+    "accuracy": 0.9517857142857142,
+    "balanced_accuracy": 0.9395934959349593,
+    "precision": 0.9072847682119205,
+    "recall": 0.9133333333333333,
+    "f1": 0.9102990033222591,
+    "roc_auc": 0.9525040650406505,
+    "pr_auc": 0.9113030740549795,
+    "brier": 0.05225968384098785,
+    "predicted_positive_rate": 0.26964285714285713
+  },
+  "top_permutation_features": [
+    {
+      "feature": "Times of using TFT-B grinding disk",
+      "permutation_importance_mean": 0.5088418577600106,
+      "permutation_importance_std": 0.026233446732320483
+    },
+    {
+      "feature": "Use times of CF2-B grinding disc",
+      "permutation_importance_mean": 0.33937894828911797,
+      "permutation_importance_std": 0.02650001086376963
+    },
+    {
+      "feature": "Down Feeding knife pressure",
+      "permutation_importance_mean": 0.24991989428842679,
+      "permutation_importance_std": 0.01736419314788366
+    },
+    {
+      "feature": "CF2 grinding length compensation value",
+      "permutation_importance_mean": 0.1820052188730587,
+      "permutation_importance_std": 0.023750045786990134
+    },
+    {
+      "feature": "Downwind knife 1 pressure",
+      "permutation_importance_mean": 0.17065260679533115,
+      "permutation_importance_std": 0.02230175542841243
+    },
+    {
+      "feature": "TFT grinding pressure",
+      "permutation_importance_mean": 0.11188578658842295,
+      "permutation_importance_std": 0.015290392852097127
+    },
+    {
+      "feature": "Times of using TFT-A grinding disk",
+      "permutation_importance_mean": 0.08223947970646465,
+      "permutation_importance_std": 0.012393930170489873
+    },
+    {
+      "feature": "CF2 grinding press-in volume",
+      "permutation_importance_mean": 0.05789061082674,
+      "permutation_importance_std": 0.010211242626450774
+    },
+    {
+      "feature": "CF2 grinding pressure",
+      "permutation_importance_mean": 0.0320500816318443,
+      "permutation_importance_std": 0.00886178995497511
+    },
+    {
+      "feature": "TFT grinding length compensation value",
+      "permutation_importance_mean": 0.025582096677784636,
+      "permutation_importance_std": 0.0060792686955777305
+    }
+  ],
+  "cf2b_rank": 2,
+  "scaler_feature_count": 19
+}

@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.pytest_cache/
+.coverage
+htmlcov/
+.ipynb_checkpoints/
+.presentation-build/
+
+# Virtual environments and local dependencies
+.venv/
+venv/
+env/
+.deps/
+
+# Raw and confidential data
+data/*
+!data/README.md
+
+# Record-level or generated local artefacts
+artifacts/processed/
+artifacts/models/
+*.joblib
+deliverables/*.docx
+deliverables/*.pdf
+deliverables/*.zip
+
+# IDE and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs and local environment files
+*.log
+.env
+.env.*

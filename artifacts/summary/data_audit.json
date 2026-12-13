@@ -1,0 +1,431 @@
+{
+  "dataset": {
+    "raw_shape": [
+      2798,
+      24
+    ],
+    "clean_shape": [
+      2798,
+      20
+    ],
+    "raw_feature_count": 23,
+    "clean_feature_count": 19,
+    "missing_cells": 0,
+    "duplicate_full_rows": 242,
+    "feature_signature_duplicate_rows": 476,
+    "unique_feature_signatures": 2556,
+    "duplicate_signature_groups": 234,
+    "largest_signature_group": 4,
+    "conflicting_target_groups": 0
+  },
+  "target": {
+    "0": {
+      "count": 2051,
+      "rate": 0.7330235882773409
+    },
+    "1": {
+      "count": 747,
+      "rate": 0.26697641172265907
+    }
+  },
+  "constant_columns": [
+    "TFT grinding times"
+  ],
+  "identical_columns_in_raw": [
+    [
+      "TFT grinding speed",
+      "CF2 Grinding speed"
+    ],
+    [
+      "Downwind knife 1 pressure",
+      "Up Feeding knife pressure"
+    ],
+    [
+      "Downwind knife 4 pressure",
+      "Down water knife 2 Pressure"
+    ]
+  ],
+  "removed_columns": [
+    "TFT grinding times",
+    "CF2 Grinding speed",
+    "Down water knife 2 Pressure",
+    "Up Feeding knife pressure"
+  ],
+  "cf2b_order": {
+    "pearson_row_position": 0.9685892928894168,
+    "spearman_row_position": 0.9999999349463298,
+    "strictly_non_decreasing": true,
+    "pearson_with_target": 0.5436539174424811
+  },
+  "cf2b_deciles": [
+    {
+      "decile": 1,
+      "minimum": 548,
+      "maximum": 29417,
+      "records": 280,
+      "positive": 4,
+      "positive_rate": 0.014285714285714285
+    },
+    {
+      "decile": 2,
+      "minimum": 29454,
+      "maximum": 33109,
+      "records": 280,
+      "positive": 6,
+      "positive_rate": 0.02142857142857143
+    },
+    {
+      "decile": 3,
+      "minimum": 33111,
+      "maximum": 41466,
+      "records": 280,
+      "positive": 18,
+      "positive_rate": 0.06428571428571428
+    },
+    {
+      "decile": 4,
+      "minimum": 41502,
+      "maximum": 49301,
+      "records": 279,
+      "positive": 15,
+      "positive_rate": 0.053763440860215055
+    },
+    {
+      "decile": 5,
+      "minimum": 49303,
+      "maximum": 52237,
+      "records": 280,
+      "positive": 38,
+      "positive_rate": 0.1357142857142857
+    },
+    {
+      "decile": 6,
+      "minimum": 52245,
+      "maximum": 53548,
+      "records": 281,
+      "positive": 46,
+      "positive_rate": 0.16370106761565836
+    },
+    {
+      "decile": 7,
+      "minimum": 53550,
+      "maximum": 59754,
+      "records": 279,
+      "positive": 122,
+      "positive_rate": 0.43727598566308246
+    },
+    {
+      "decile": 8,
+      "minimum": 59756,
+      "maximum": 70418,
+      "records": 279,
+      "positive": 115,
+      "positive_rate": 0.4121863799283154
+    },
+    {
+      "decile": 9,
+      "minimum": 70424,
+      "maximum": 82948,
+      "records": 280,
+      "positive": 146,
+      "positive_rate": 0.5214285714285715
+    },
+    {
+      "decile": 10,
+      "minimum": 83003,
+      "maximum": 99992,
+      "records": 280,
+      "positive": 237,
+      "positive_rate": 0.8464285714285714
+    }
+  ],
+  "thresholds": [
+    {
+      "threshold": 50000,
+      "below_records": 1294,
+      "below_positive_rate": 0.03554868624420402,
+      "at_or_above_records": 1504,
+      "at_or_above_positive_rate": 0.4660904255319149
+    },
+    {
+      "threshold": 53761,
+      "below_records": 1764,
+      "below_positive_rate": 0.07936507936507936,
+      "at_or_above_records": 1034,
+      "at_or_above_positive_rate": 0.5870406189555126
+    },
+    {
+      "threshold": 60000,
+      "below_records": 1966,
+      "below_positive_rate": 0.12868769074262462,
+      "at_or_above_records": 832,
+      "at_or_above_positive_rate": 0.59375
+    }
+  ],
+  "ordered_blocks": [
+    {
+      "block": 0,
+      "records": 560,
+      "positive": 10,
+      "positive_rate": 0.017857142857142856,
+      "minimum_usage": 548,
+      "maximum_usage": 33109
+    },
+    {
+      "block": 1,
+      "records": 559,
+      "positive": 33,
+      "positive_rate": 0.059033989266547404,
+      "minimum_usage": 33111,
+      "maximum_usage": 49301
+    },
+    {
+      "block": 2,
+      "records": 561,
+      "positive": 84,
+      "positive_rate": 0.1497326203208556,
+      "minimum_usage": 49303,
+      "maximum_usage": 53548
+    },
+    {
+      "block": 3,
+      "records": 558,
+      "positive": 237,
+      "positive_rate": 0.42473118279569894,
+      "minimum_usage": 53550,
+      "maximum_usage": 70418
+    },
+    {
+      "block": 4,
+      "records": 560,
+      "positive": 383,
+      "positive_rate": 0.6839285714285714,
+      "minimum_usage": 70424,
+      "maximum_usage": 99992
+    }
+  ],
+  "top_target_correlations": [
+    {
+      "feature": "Use times of CF2-B grinding disc",
+      "correlation": 0.543653917442482
+    },
+    {
+      "feature": "Times of using TFT-B grinding disk",
+      "correlation": 0.5336354409111743
+    },
+    {
+      "feature": "Use times of CF2-A grinding disc",
+      "correlation": 0.30169406338644505
+    },
+    {
+      "feature": "Times of using TFT-A grinding disk",
+      "correlation": 0.26276452898033253
+    },
+    {
+      "feature": "CF2 grinding pressure",
+      "correlation": 0.18513728740533852
+    },
+    {
+      "feature": "TFT grinding pressure",
+      "correlation": 0.1844260960033727
+    },
+    {
+      "feature": "Down Feeding knife pressure",
+      "correlation": 0.1690247613940977
+    },
+    {
+      "feature": "Inlet downwind knife pressure",
+      "correlation": 0.14528546575864643
+    },
+    {
+      "feature": "Downwind knife 1 pressure",
+      "correlation": 0.13398903984800645
+    },
+    {
+      "feature": "TFT grinding length compensation value",
+      "correlation": 0.12479814498990391
+    },
+    {
+      "feature": "Inlet wind blade pressure",
+      "correlation": 0.11382940777928054
+    },
+    {
+      "feature": "CF2 grinding length compensation value",
+      "correlation": 0.11095253800709745
+    },
+    {
+      "feature": "Downwind knife 4 pressure",
+      "correlation": 0.09445517317060209
+    },
+    {
+      "feature": "Wind blade 4 pressure",
+      "correlation": 0.08616217213372664
+    },
+    {
+      "feature": "Upper water knife 2 Pressure",
+      "correlation": 0.06639652375998369
+    }
+  ],
+  "grinding_feature_correlations": {
+    "Times of using TFT-A grinding disk": 0.262764528980332,
+    "Times of using TFT-B grinding disk": 0.533635440911175,
+    "Use times of CF2-A grinding disc": 0.30169406338644505,
+    "Use times of CF2-B grinding disc": 0.5436539174424811
+  },
+  "feature_effects": [
+    {
+      "feature": "Times of using TFT-B grinding disk",
+      "mean_class_0": 35818.8132618235,
+      "mean_class_1": 68873.43373493975,
+      "standardized_mean_difference": 1.4779173652237043,
+      "abs_effect": 1.4779173652237043
+    },
+    {
+      "feature": "Use times of CF2-B grinding disc",
+      "mean_class_0": 46909.63529985373,
+      "mean_class_1": 71273.33065595716,
+      "standardized_mean_difference": 1.4532240494483482,
+      "abs_effect": 1.4532240494483482
+    },
+    {
+      "feature": "Use times of CF2-A grinding disc",
+      "mean_class_0": 43530.961482203806,
+      "mean_class_1": 62266.57295850067,
+      "standardized_mean_difference": 0.7656919226779553,
+      "abs_effect": 0.7656919226779553
+    },
+    {
+      "feature": "Times of using TFT-A grinding disk",
+      "mean_class_0": 45517.99804973184,
+      "mean_class_1": 61549.83801874163,
+      "standardized_mean_difference": 0.6781700013545783,
+      "abs_effect": 0.6781700013545783
+    },
+    {
+      "feature": "TFT grinding pressure",
+      "mean_class_0": 0.13001950268161871,
+      "mean_class_1": 0.14061579651941097,
+      "standardized_mean_difference": 0.44857227218021334,
+      "abs_effect": 0.44857227218021334
+    },
+    {
+      "feature": "CF2 grinding pressure",
+      "mean_class_0": 0.13132618235007312,
+      "mean_class_1": 0.14109772423025432,
+      "standardized_mean_difference": 0.44796765953703305,
+      "abs_effect": 0.44796765953703305
+    },
+    {
+      "feature": "Down Feeding knife pressure",
+      "mean_class_0": 0.22279473427596294,
+      "mean_class_1": 0.23177376171352074,
+      "standardized_mean_difference": 0.4336373065293701,
+      "abs_effect": 0.4336373065293701
+    },
+    {
+      "feature": "Inlet downwind knife pressure",
+      "mean_class_0": 0.15744807411019013,
+      "mean_class_1": 0.1636144578313253,
+      "standardized_mean_difference": 0.34325116757696605,
+      "abs_effect": 0.34325116757696605
+    },
+    {
+      "feature": "Downwind knife 1 pressure",
+      "mean_class_0": 0.20150901999024867,
+      "mean_class_1": 0.20689290495314594,
+      "standardized_mean_difference": 0.31767057617909394,
+      "abs_effect": 0.31767057617909394
+    },
+    {
+      "feature": "TFT grinding length compensation value",
+      "mean_class_0": 78.54705021940516,
+      "mean_class_1": 89.43775100401606,
+      "standardized_mean_difference": 0.3046536016001558,
+      "abs_effect": 0.3046536016001558
+    },
+    {
+      "feature": "CF2 grinding length compensation value",
+      "mean_class_0": 78.54705021940516,
+      "mean_class_1": 88.35341365461848,
+      "standardized_mean_difference": 0.26609424326604275,
+      "abs_effect": 0.26609424326604275
+    },
+    {
+      "feature": "Inlet wind blade pressure",
+      "mean_class_0": 0.2108278888347148,
+      "mean_class_1": 0.21450334672021423,
+      "standardized_mean_difference": 0.2645092879924909,
+      "abs_effect": 0.2645092879924909
+    },
+    {
+      "feature": "Downwind knife 4 pressure",
+      "mean_class_0": 0.46426864943929785,
+      "mean_class_1": 0.4751459170013386,
+      "standardized_mean_difference": 0.2228725362844764,
+      "abs_effect": 0.2228725362844764
+    },
+    {
+      "feature": "Wind blade 4 pressure",
+      "mean_class_0": 0.21899804973183815,
+      "mean_class_1": 0.22276439089692102,
+      "standardized_mean_difference": 0.18863908419486938,
+      "abs_effect": 0.18863908419486938
+    },
+    {
+      "feature": "Upper water knife 2 Pressure",
+      "mean_class_0": 0.1802350073135056,
+      "mean_class_1": 0.18440963855421685,
+      "standardized_mean_difference": 0.15154020611515048,
+      "abs_effect": 0.15154020611515048
+    },
+    {
+      "feature": "CF2 grinding press-in volume",
+      "mean_class_0": 0.12322281813749392,
+      "mean_class_1": 0.11808567603748328,
+      "standardized_mean_difference": -0.08687129660961748,
+      "abs_effect": 0.08687129660961748
+    },
+    {
+      "feature": "Vacuum the arm after grinding",
+      "mean_class_0": 6508.44061433447,
+      "mean_class_1": 6508.23172690763,
+      "standardized_mean_difference": -0.0775431355882264,
+      "abs_effect": 0.0775431355882264
+    },
+    {
+      "feature": "TFT grinding speed",
+      "mean_class_0": 80.68259385665529,
+      "mean_class_1": 80.72289156626506,
+      "standardized_mean_difference": 0.009482217765079841,
+      "abs_effect": 0.009482217765079841
+    },
+    {
+      "feature": "Wind blade 3 pressure",
+      "mean_class_0": 0.21833105802047784,
+      "mean_class_1": 0.21795180722891566,
+      "standardized_mean_difference": -0.00702989260541692,
+      "abs_effect": 0.00702989260541692
+    }
+  ],
+  "all_target_correlations": {
+    "Use times of CF2-B grinding disc": 0.543653917442482,
+    "Times of using TFT-B grinding disk": 0.5336354409111743,
+    "Use times of CF2-A grinding disc": 0.30169406338644505,
+    "Times of using TFT-A grinding disk": 0.26276452898033253,
+    "CF2 grinding pressure": 0.18513728740533852,
+    "TFT grinding pressure": 0.1844260960033727,
+    "Down Feeding knife pressure": 0.1690247613940977,
+    "Inlet downwind knife pressure": 0.14528546575864643,
+    "Downwind knife 1 pressure": 0.13398903984800645,
+    "TFT grinding length compensation value": 0.12479814498990391,
+    "Inlet wind blade pressure": 0.11382940777928054,
+    "CF2 grinding length compensation value": 0.11095253800709745,
+    "Downwind knife 4 pressure": 0.09445517317060209,
+    "Wind blade 4 pressure": 0.08616217213372664,
+    "Upper water knife 2 Pressure": 0.06639652375998369,
+    "CF2 grinding press-in volume": -0.03827373907033519,
+    "Vacuum the arm after grinding": -0.034413335532458414,
+    "TFT grinding speed": 0.003989964336458713,
+    "Wind blade 3 pressure": -0.0031345642663229093
+  }
+}
